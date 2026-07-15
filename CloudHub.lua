@@ -40,10 +40,23 @@ Tabs.Home:AddButton({
     end
 })
 
+Tabs.Home:AddButton({
+    Title = "🔪 Запустить MM2",
+    Description = "Murder Mystery 2 (by RuzHub)",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/RuzHub/Roblox/refs/heads/main/Mm2"))()
+        Fluent:Notify({
+            Title = "CloudHub",
+            Content = "MM2 загружен ✅",
+            Duration = 5
+        })
+    end
+})
+
 -- ==================== SCRIPTS ====================
 Tabs.Scripts:AddParagraph({
     Title = "📜 Список скриптов",
-    Content = "Здесь собраны все скрипты от CloudHub."
+    Content = "Здесь собраны все скрипты от CloudHub и партнёров."
 })
 
 Tabs.Scripts:AddButton({
@@ -54,6 +67,19 @@ Tabs.Scripts:AddButton({
         Fluent:Notify({
             Title = "NeverChame",
             Content = "Скрипт загружен ✅ (by zynkyy)",
+            Duration = 5
+        })
+    end
+})
+
+Tabs.Scripts:AddButton({
+    Title = "MM2 (Murder Mystery 2)",
+    Description = "Скрипт от RuzHub",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/RuzHub/Roblox/refs/heads/main/Mm2"))()
+        Fluent:Notify({
+            Title = "MM2",
+            Content = "Скрипт загружен ✅ (by RuzHub)",
             Duration = 5
         })
     end
@@ -102,7 +128,7 @@ Tabs.Socials:AddParagraph({
 -- ==================== CREDITS ====================
 Tabs.Settings:AddParagraph({
     Title = "⭐ Credits",
-    Content = "☁️ CloudHub — команда разработчиков\n💻 NeverChame — by zynkyy\n\nСпасибо, что пользуешься нашим хабом ❤️"
+    Content = "☁️ CloudHub — команда разработчиков\n💻 NeverChame — by zynkyy\n🔪 MM2 — by RuzHub\n\nСпасибо, что пользуешься нашим хабом ❤️"
 })
 
 -- ==================== INIT ====================
@@ -123,4 +149,4 @@ InterfaceManager:BuildInterfaceSection(Tabs.Settings)
 SaveManager:BuildConfigSection(Tabs.Settings)
 SaveManager:LoadAutoloadConfig()
 
-print("CloudHub | Loaded ☁️ | NeverChame by zynkyy")
+print("CloudHub | Loaded ☁️ | NeverChame by zynkyy | MM2 by RuzHub")
