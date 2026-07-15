@@ -42,7 +42,7 @@ Tabs.Home:AddButton({
 -- ==================== SCRIPTS ====================
 Tabs.Scripts:AddButton({
     Title = "NeverChame",
-    Description = "Чит от FinikDev",
+    Description = "Чит от zynkyy",
     Callback = function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/FinikDev631/NeverChame/refs/heads/main/neverchame.lua"))()
     end
